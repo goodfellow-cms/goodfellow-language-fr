@@ -44,6 +44,8 @@ jobs:
       group: coderabbit-reviewed
       cancel-in-progress: false
     runs-on: ubuntu-latest
+    # A run held up past this would keep the group from the next one, which sets the same statuses.
+    timeout-minutes: 10
     permissions:
       checks: read
       contents: read
