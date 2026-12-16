@@ -6,8 +6,9 @@
 # for staged publishing only, as the README says.
 #
 # The tests run in a job of their own, which can only read the repository, so no package they load runs where npm's
-# publishing token can be had: the stage job runs none of the repository's code, and stages the file the build job
-# packed, once its digest is the one the build job printed.
+# publishing token can be had. The build job then packs a fresh checkout without installing anything, so what it packs
+# is the tagged commit's files, whatever the tests' packages did. The stage job runs none of the repository's code, and
+# stages the file the build job packed, once its digest is the one the build job printed.
 
 name: Publish
 
@@ -25,7 +26,24 @@ defaults:
     shell: bash
 
 jobs:
+  test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          check-latest: true
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+
   build:
+    # Packs the tagged commit as checked out, installing nothing, once its tests pass.
+    needs: test
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -55,16 +73,16 @@ jobs:
         with:
           node-version: 24
           check-latest: true
-      - run: npm ci --no-audit --no-fund
-      - run: npm test
-      # What's staged is what was just tested, packed once. Its digest is what the stage job checks and the maintainer
-      # compares before approving. `.npmrc`'s `ignore-scripts` keeps npm from running any script while packing.
+          package-manager-cache: false
+      # What's staged is the commit the test job tested, packed once, with no package installed. Its digest is what the
+      # stage job checks and the maintainer compares before approving. `--ignore-scripts` keeps npm from running any
+      # script while packing.
       - id: pack
         run: |
           dest="$RUNNER_TEMP/package"
           mkdir -p "$dest"
           name=$(node -p 'require("./package.json").name')
-          tarball=$(npm pack --json --pack-destination "$dest" | node -p 'JSON.parse(require("fs").readFileSync(0, "utf8"))[0].filename')
+          tarball=$(npm pack --ignore-scripts --json --pack-destination "$dest" | node -p 'JSON.parse(require("fs").readFileSync(0, "utf8"))[0].filename')
           digest="sha512-$(openssl dgst -sha512 -binary "$dest/$tarball" | base64 -w0)"
           {
             echo "name=$name"
