@@ -90,13 +90,16 @@ Every change that reaches the published pack needs a changeset: run `npx changes
 3. [`publish.yml`](.github/workflows/publish.yml) checks the pack again and packs it, in a job that can only read the repository, then stages that file on npm from a job that runs none of the repository's code and holds npm's publishing identity alone, with [provenance](https://docs.npmjs.com/generating-provenance-statements), which the Admin panel languages screen shows owners: which repository and commit it was built from. A staged version isn't published: nobody can install it until a maintainer approves it. The run's page lists the digest of the file it staged.
 4. Approve it from your computer, with npm 11.15 or later, signed in to npm (`npm login`): `npm stage list goodfellow-language-fr` lists what's waiting, with each one's id and digest. Compare the digest with the run's, then run `npm stage approve <id>`, which asks for your two-factor code and publishes it.
 
-The workflow signs in to npm with [trusted publishing](https://docs.npmjs.com/trusted-publishers), so the repository holds no npm token, and it may only stage versions. Set it up once, with npm 11.15 or later, shortly before a release, since npm drops a trusted publisher that hasn't staged anything within 2 days:
+The workflow signs in to npm with [trusted publishing](https://docs.npmjs.com/trusted-publishers), so the repository holds no npm token, and it may only stage versions. Set it up once:
 
-```sh
-npm trust github goodfellow-language-fr --file publish.yml --repo goodfellow-cms/goodfellow-language-fr --allow-stage-publish --yes
-```
+1. In the repository's **Settings → Environments**, make an environment named `npm`. Under **Deployment branches and tags**, choose **Selected branches and tags** and add only the tag pattern `v*`. The workflow's stage job runs in it, so only a run for a `v` tag can stage a release, which the workflow's own check can't ensure, since a branch can carry a changed copy of the workflow.
+2. With npm 11.15 or later, shortly before a release, since npm drops a trusted publisher that hasn't staged anything within 2 days, give the package a trusted publisher that takes only that environment:
 
-Then choose **Require two-factor authentication and disallow tokens** under the package's **Settings → Publishing access**, and keep pushing `v` tags to maintainers with a tag ruleset, as [Harbor's README](https://github.com/goodfellow-cms/goodfellow-theme-harbor#publishing-a-version) describes. A new package's first version has to be published from a computer (`npm publish --access public`), since trusted publishing is set up in a package's settings.
+   ```sh
+   npm trust github goodfellow-language-fr --file publish.yml --repo goodfellow-cms/goodfellow-language-fr --environment npm --allow-stage-publish --yes
+   ```
+
+Without `--environment npm`, npm takes `publish.yml` run from any branch or tag. A package has one trusted publisher, so if it already has one added without it, find its id with `npm trust list goodfellow-language-fr`, remove it with `npm trust revoke --id <id> goodfellow-language-fr`, and add it again as above. Then choose **Require two-factor authentication and disallow tokens** under the package's **Settings → Publishing access**, and keep pushing `v` tags to maintainers with a tag ruleset, as [Harbor's README](https://github.com/goodfellow-cms/goodfellow-theme-harbor#publishing-a-version) describes. A new package's first version has to be published from a computer (`npm publish --access public`), since trusted publishing is set up in a package's settings.
 
 The Admin panel languages screen offers a version once it's 3 days old, since most harmful versions of npm packages are found and removed by then.
 
