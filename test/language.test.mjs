@@ -54,10 +54,20 @@ const OLDER_LABELS = [
   "Yes: leave out scripts, styles and frames",
 ];
 
+// The admin panel's own strings, by key, that releases in package.json's peer
+// range still show and later ones took out, kept for the same reason.
+const OLDER_STRINGS = [
+  // Up to 0.16.
+  "theme.preview",
+  // Up to 0.17.
+  "pages.homeCantDelete",
+];
+
 test("has nothing Goodfellow no longer says", () => {
   const known = new Set([
     ...sources.map((source) => source.key),
     ...OLDER_LABELS.map((label) => sourceKey("labels", label)),
+    ...OLDER_STRINGS.map((key) => sourceKey("strings", key)),
   ]);
   const stale = ["strings", "puck", "labels"].flatMap((table) =>
     Object.keys(manifest[table])
@@ -67,11 +77,15 @@ test("has nothing Goodfellow no longer says", () => {
   assert.deepEqual(stale, []);
 });
 
-test("keeps older releases' labels only while today's English says them differently", () => {
+test("keeps older releases' labels and strings only while today's English doesn't have them", () => {
   const known = new Set(sources.map((source) => source.key));
   for (const label of OLDER_LABELS) {
     assert.ok(manifest.labels[label], `${label} has no French`);
     assert.ok(!known.has(sourceKey("labels", label)), `${label} is today's English, so it needn't be listed`);
+  }
+  for (const key of OLDER_STRINGS) {
+    assert.ok(manifest.strings[key], `${key} has no French`);
+    assert.ok(!known.has(sourceKey("strings", key)), `${key} is a string of today's, so it needn't be listed`);
   }
 });
 
