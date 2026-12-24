@@ -39,6 +39,9 @@
     "A list to choose one from": {
       "text": "Une liste où en choisir un"
     },
+    "A list's first choice, before one is picked": {
+      "text": "Premier choix d'une liste, avant qu'un choix soit fait"
+    },
     "A menu that opens": {
       "text": "Un menu qui s'ouvre"
     },
@@ -54,8 +57,14 @@
     "A page for each choice of": {
       "text": "Une page pour chaque choix de"
     },
+    "A picture's link's name when it has no description ({n} and {total} are its place)": {
+      "text": "Nom du lien d'une image sans description ({n} et {total} indiquent sa position)"
+    },
     "A question": {
       "text": "Une question"
+    },
+    "A section heading": {
+      "text": "Un titre de section"
     },
     "A switch between light and dark": {
       "text": "Un interrupteur entre clair et sombre"
@@ -173,6 +182,12 @@
     },
     "Button links to": {
       "text": "Le bouton renvoie vers"
+    },
+    "Button that starts it again": {
+      "text": "Bouton qui le relance"
+    },
+    "Button that stops the count": {
+      "text": "Bouton qui arrête le compte à rebours"
     },
     "Button under the box": {
       "text": "Bouton sous la zone"
@@ -567,6 +582,9 @@
     "Kind": {
       "text": "Type"
     },
+    "Kind of heading": {
+      "text": "Type de titre"
+    },
     "Kit (ConvertKit)": {
       "text": "Kit (ConvertKit)"
     },
@@ -575,6 +593,9 @@
     },
     "Label at the top, such as Most popular (optional)": {
       "text": "Étiquette en haut, comme Le plus populaire (facultatif)"
+    },
+    "Label: say where it goes, such as See service times": {
+      "text": "Texte : dites où il mène, comme Voir les horaires"
     },
     "Landscape (4:3)": {
       "text": "Paysage (4:3)"
@@ -816,6 +837,9 @@
     "Newsletter signup": {
       "text": "Inscription à la lettre d'information"
     },
+    "Next button, for screen readers": {
+      "text": "Bouton suivant, pour les lecteurs d'écran"
+    },
     "Next month's link, for screen readers": {
       "text": "Lien vers le mois suivant, pour les lecteurs d'écran"
     },
@@ -833,6 +857,9 @@
     },
     "Normal": {
       "text": "Normal"
+    },
+    "Note that says what * means, when a question must be answered": {
+      "text": "Note qui dit ce que signifie *, quand une question demande une réponse"
     },
     "Nothing": {
       "text": "Rien"
@@ -989,6 +1016,9 @@
     },
     "Previous and next": {
       "text": "Précédent et suivant"
+    },
+    "Previous button, for screen readers": {
+      "text": "Bouton précédent, pour les lecteurs d'écran"
     },
     "Previous month's link, for screen readers": {
       "text": "Lien vers le mois précédent, pour les lecteurs d'écran"
@@ -1287,6 +1317,9 @@
     "The YouTube video's address, or its ID": {
       "text": "L'adresse de la vidéo YouTube, ou son identifiant"
     },
+    "The code's name for screen readers, when it has no title": {
+      "text": "Nom du code pour les lecteurs d'écran, quand il n'a pas de titre"
+    },
     "The collection's order": {
       "text": "L'ordre de la collection"
     },
@@ -1305,6 +1338,12 @@
     "The media library": {
       "text": "La médiathèque"
     },
+    "The name for screen readers of code in Markdown": {
+      "text": "Nom du code en Markdown pour les lecteurs d'écran"
+    },
+    "The page's main heading": {
+      "text": "Le titre principal de la page"
+    },
     "The player's embed address, or the embed code the other site gives": {
       "text": "L'adresse d'intégration du lecteur, ou le code d'intégration que donne l'autre site"
     },
@@ -1322,6 +1361,9 @@
     },
     "The site's search": {
       "text": "La recherche du site"
+    },
+    "The table's name for screen readers, when it has no caption": {
+      "text": "Nom du tableau pour les lecteurs d'écran, quand il n'a pas de légende"
     },
     "The video's own (wide for players)": {
       "text": "Celui de la vidéo (large pour les lecteurs)"
@@ -1401,6 +1443,21 @@
     "What it says once the moment has come": {
       "text": "Ce qu'il affiche une fois le moment venu"
     },
+    "What screen readers hear after each link, which opens a new tab": {
+      "text": "Ce qu'annoncent les lecteurs d'écran après chaque lien, qui ouvre un nouvel onglet"
+    },
+    "What screen readers hear after the button, which opens a new tab": {
+      "text": "Ce qu'annoncent les lecteurs d'écran après le bouton, qui ouvre un nouvel onglet"
+    },
+    "What screen readers hear once code in Markdown is copied": {
+      "text": "Ce qu'annoncent les lecteurs d'écran une fois le code en Markdown copié"
+    },
+    "What screen readers hear once it's copied": {
+      "text": "Ce qu'annoncent les lecteurs d'écran une fois la copie faite"
+    },
+    "What screen readers hear when results show ({count} is how many)": {
+      "text": "Ce qu'annoncent les lecteurs d'écran quand des résultats s'affichent ({count} est leur nombre)"
+    },
     "What the document is, for screen readers": {
       "text": "Ce qu'est le document, pour les lecteurs d'écran"
     },
@@ -1463,6 +1520,9 @@
     },
     "Wide (16:9)": {
       "text": "Large (16:9)"
+    },
+    "Word before the heading, for each kind": {
+      "text": "Mot avant le titre, pour chaque type"
     },
     "Word for the next item": {
       "text": "Mot pour l'élément suivant"
@@ -1818,6 +1878,10 @@
     }
   },
   "strings": {
+    "account.draftsKept": {
+      "source": "60185d86",
+      "text": "Ce navigateur n'a pas pu supprimer les brouillons qu'il conserve. Avant que quelqu'un d'autre utilise cet ordinateur, effacez les données de ce site dans les réglages du navigateur."
+    },
     "account.signOut": {
       "source": "8b4f3c70",
       "text": "Se déconnecter"
@@ -1833,6 +1897,10 @@
     "action.close": {
       "source": "cd86acc3",
       "text": "Fermer"
+    },
+    "action.more": {
+      "source": "3074e04b",
+      "text": "Plus d'actions"
     },
     "action.redo": {
       "source": "7412e5e9",
@@ -2251,8 +2319,8 @@
       "text": "La version {version} sera proposée quand elle aura {days} jours."
     },
     "adminText.problem.empty": {
-      "source": "b9803720",
-      "text": "Ce texte est vide."
+      "source": "237bf881",
+      "text": "Tapez une traduction, ou gardez l'anglais en retirant votre modification."
     },
     "adminText.problem.placeholders": {
       "source": "3317a3ec",
@@ -2341,6 +2409,10 @@
     "ai.costHint": {
       "source": "e313b66c",
       "text": "{service} peut facturer chaque demande au compte auquel appartient la clé. Il est conseillé d'y fixer une limite de dépenses."
+    },
+    "ai.customInBroker": {
+      "source": "2ae90416",
+      "text": "Votre propre service ne peut pas être utilisé ici, car la page où vous vous êtes connecté ne conserve des clés que pour les services de la liste. Choisissez plutôt l'un d'eux."
     },
     "ai.done": {
       "source": "c81e052f",
@@ -2437,6 +2509,10 @@
     "ai.keyHint": {
       "source": "7a22b51b",
       "text": "Votre clé reste dans ce navigateur et n'est envoyée qu'à {service}."
+    },
+    "ai.keyInBroker": {
+      "source": "a6458d0b",
+      "text": "Ajoutez votre clé {service} sous AI keys sur la page où vous vous êtes connecté, qui la conserve hors de portée des pages du site."
     },
     "ai.label": {
       "source": "23d5135f",
@@ -2621,6 +2697,14 @@
     "ai.write": {
       "source": "6bbc3209",
       "text": "L'écrire"
+    },
+    "app.documentTitle": {
+      "source": "d3fddf01",
+      "text": "{screen} · {site}"
+    },
+    "app.opensNewTab": {
+      "source": "cea87834",
+      "text": "(s'ouvre dans un nouvel onglet)"
     },
     "app.title": {
       "source": "1dfb1a29",
@@ -3347,8 +3431,12 @@
       "text": "Nom"
     },
     "collections.empty": {
-      "source": "270030d1",
-      "text": "Il n'y a pas encore de collections."
+      "source": "c1d357de",
+      "text": "Il n'y a pas encore de collections. Une collection contient des choses comme des événements ou des actualités. Choisissez Nouvelle collection pour en créer une."
+    },
+    "collections.emptyEditor": {
+      "source": "2b67ddcd",
+      "text": "Il n'y a pas encore de collections. Une collection contient des choses comme des événements ou des actualités. Demandez à un propriétaire du site d'en créer une."
     },
     "collections.intro": {
       "source": "a1ef450e",
@@ -3826,6 +3914,10 @@
       "source": "e72b4d41",
       "text": "Consentement des visiteurs"
     },
+    "css.error.buildRules": {
+      "source": "9911eccb",
+      "text": "Le CSS personnalisé ne peut pas utiliser {rules}, car cela chargerait d'autres fichiers dans la construction du site, qui s'arrête dans ce cas. Mettez-les plutôt dans la feuille de style du site lui-même."
+    },
     "css.intro": {
       "source": "37198d89",
       "text": "Le CSS ici s'applique à chaque page et remplace les styles propres aux blocs. Le @apply de Tailwind fonctionne aussi."
@@ -3857,6 +3949,10 @@
     "deletePage.body": {
       "source": "9ab126e8",
       "text": "La page à {path} sera retirée du site. Si quelque chose sur le site y renvoie, ces liens doivent d'abord être modifiés."
+    },
+    "deletePage.bodyWithHistory": {
+      "source": "f9a2b5b5",
+      "text": "La page à {path} sera retirée du site. Si quelque chose sur le site y renvoie, ces liens doivent d'abord être modifiés. Si vous en avez de nouveau besoin, Paramètres du site → Historique du site permet de restaurer le site tel qu'il était avant."
     },
     "deletePage.message": {
       "source": "66fafafd",
@@ -4086,6 +4182,10 @@
       "source": "fe06ad9f",
       "text": "Sur Cloudflare Pages : ouvrez le projet du site, allez dans Custom domains et configurez le domaine. Pour un domaine comme www.example.org, Cloudflare affiche un enregistrement CNAME à ajouter chez votre registraire. Pour example.org lui-même, le domaine doit utiliser les serveurs de noms de Cloudflare, ce que Cloudflare vous explique pas à pas. Une fois que le site fonctionne à sa nouvelle adresse, indiquez-la dans Général → Adresse du site et publiez."
     },
+    "domain.elsewhere.cloudflareWorkers": {
+      "source": "637bf80b",
+      "text": "Sur Cloudflare Workers : le domaine doit utiliser les serveurs de noms de Cloudflare, ce que Cloudflare vous explique pas à pas quand vous ajoutez le domaine à votre compte. Ouvrez ensuite le Worker du site, allez dans Settings → Domains & Routes et ajoutez le domaine comme domaine personnalisé ; Cloudflare ajoute lui-même ses enregistrements. Une fois que le site fonctionne à sa nouvelle adresse, indiquez-la dans Général → Adresse du site et publiez."
+    },
     "domain.elsewhere.netlify": {
       "source": "a7bb7e60",
       "text": "Sur Netlify : ouvrez le site, allez dans Domain management et ajoutez le domaine. Netlify affiche les enregistrements à ajouter chez votre registraire, ou propose de gérer lui-même le DNS du domaine. Une fois que le site fonctionne à sa nouvelle adresse, indiquez-la dans Général → Adresse du site et publiez."
@@ -4115,8 +4215,8 @@
       "text": "Le certificat HTTPS n'est pas encore prêt. Réessayez dans quelque temps."
     },
     "domain.error.other": {
-      "source": "bf22e250",
-      "text": "Un problème est survenu."
+      "source": "c8182921",
+      "text": "La mise à jour du domaine n'a pas pu se terminer, et aucune raison n'a été donnée. Rechargez cet écran pour vérifier où elle en est, ou réessayez dans un instant. Si cela se reproduit, les détails ci-dessous peuvent aider un développeur."
     },
     "domain.error.taken": {
       "source": "e72a3cc5",
@@ -4307,16 +4407,16 @@
       "text": "Brouillon à ouvrir"
     },
     "draft.conflict": {
-      "source": "26edf965",
+      "source": "c6478699",
       "text": "Quelqu'un d'autre a publié des modifications de certaines des mêmes pages ou des mêmes réglages depuis le début de ce brouillon, donc il ne peut pas être publié tel quel. Soumettez-le pour relecture, ou abandonnez-le et refaites les modifications."
     },
     "draft.conflictKept": {
-      "source": "79a17e66",
+      "source": "da9adcc4",
       "text": "Quelqu'un d'autre a publié des modifications de certaines des mêmes pages ou des mêmes réglages depuis le début de ce brouillon, donc il ne peut pas être publié tel quel. Abandonnez-le et refaites les modifications."
     },
     "draft.discard": {
-      "source": "02e429c3",
-      "text": "Abandonner"
+      "source": "8789fd5e",
+      "text": "Abandonner le brouillon"
     },
     "draft.discardBody": {
       "source": "e7ed1b9e",
@@ -4327,7 +4427,7 @@
       "text": "Le brouillon n'a pas pu être abandonné. Vérifiez votre connexion et réessayez."
     },
     "draft.discardTitle": {
-      "source": "98d37bb7",
+      "source": "692621a5",
       "text": "Abandonner ce brouillon ?"
     },
     "draft.error": {
@@ -4451,7 +4551,7 @@
       "text": "Déplacer après"
     },
     "editEntry.images.remove": {
-      "source": "6de35316",
+      "source": "21a5901d",
       "text": "Retirer"
     },
     "editEntry.images.up": {
@@ -4479,7 +4579,7 @@
       "text": "Rien dans {name} ne correspond."
     },
     "editEntry.items.remove": {
-      "source": "d58e6c12",
+      "source": "77ad28ad",
       "text": "Retirer {title}"
     },
     "editEntry.items.search": {
@@ -4518,6 +4618,22 @@
       "source": "1db9bb7e",
       "text": "Cette page n'existe pas. Elle a peut-être été déplacée ou supprimée."
     },
+    "editor.addBlock": {
+      "source": "7dd82cdc",
+      "text": "Ajouter le bloc {block} à la page"
+    },
+    "editor.addBlockHint": {
+      "source": "5e6d5774",
+      "text": "Appuyez sur Entrée pour ajouter ce bloc après celui qui est choisi, ou faites-le glisser sur la page."
+    },
+    "editor.blockAdded": {
+      "source": "378b1bad",
+      "text": "Bloc {block} ajouté à la page."
+    },
+    "editor.blockMoved": {
+      "source": "b13cfbbc",
+      "text": "Déplacé à la position {position} sur {total}."
+    },
     "editor.blockSearch": {
       "source": "883480f5",
       "text": "Rechercher des blocs"
@@ -4529,6 +4645,10 @@
     "editor.blockSearchNone": {
       "source": "6d5186da",
       "text": "Aucun bloc ne correspond. Essayez un autre mot, comme « image » ou « colonnes »."
+    },
+    "editor.canvasBlock": {
+      "source": "9e8e1537",
+      "text": "Bloc {block}"
     },
     "editor.choose": {
       "source": "4968bf98",
@@ -4549,6 +4669,18 @@
     "editor.leftSidebar": {
       "source": "2663ec54",
       "text": "Afficher ou masquer les blocs et le plan"
+    },
+    "editor.moveDown": {
+      "source": "2b87faa8",
+      "text": "Descendre"
+    },
+    "editor.moveGroup": {
+      "source": "5bfc7199",
+      "text": "Déplacer ce bloc"
+    },
+    "editor.moveUp": {
+      "source": "e6379e41",
+      "text": "Monter"
     },
     "editor.notPublished": {
       "source": "028af137",
@@ -4774,6 +4906,10 @@
       "source": "0ba0c8ce",
       "text": "Il n'y a encore rien dans {name}."
     },
+    "entries.emptyAdd": {
+      "source": "2fcc361d",
+      "text": "Il n'y a encore rien dans {name}. Choisissez « Ajouter : {entry} » pour commencer."
+    },
     "entries.sourceUnread": {
       "source": "9ce9b30f",
       "text": "Les éléments de {name} ne peuvent pas être lus depuis {source} pour le moment. Réessayez dans quelques minutes."
@@ -4927,8 +5063,8 @@
       "text": "Télécharger le fichier d'export"
     },
     "export.error": {
-      "source": "a2ed5bae",
-      "text": "Le fichier d'export n'a pas pu être créé."
+      "source": "7803a039",
+      "text": "Le fichier d'export n'a pas pu être créé. Réessayez. Si cela se reproduit, les détails ci-dessous peuvent aider un développeur."
     },
     "export.intro": {
       "source": "c8b937a7",
@@ -4945,6 +5081,10 @@
     "export.note.leftOutBlock": {
       "source": "b5d1ee58",
       "text": "WordPress n'a rien de comparable au bloc {name}, donc il a été omis : {items}."
+    },
+    "export.note.members": {
+      "source": "cc72fc71",
+      "text": "Réservés aux membres, donc ce sont des articles privés une fois le fichier importé par WordPress, que seuls ses éditeurs et ses administrateurs peuvent y lire, ou des brouillons tant qu'ils attendent d'être affichés, et les liens de menu qui y mènent sont omis. Le fichier lui-même contient leur texte, donc toute personne qui l'a peut les lire : {items}."
     },
     "export.note.noAddress": {
       "source": "575a8b6d",
@@ -5518,6 +5658,22 @@
       "source": "4930944f",
       "text": "Téléphone"
     },
+    "general.sameAs": {
+      "source": "9ed37989",
+      "text": "Autres profils"
+    },
+    "general.sameAsHint": {
+      "source": "2e9be3dc",
+      "text": "Les adresses de votre organisation sur d'autres sites (comme GitHub, LinkedIn ou Wikipédia), une par ligne. Les moteurs de recherche et les outils d'IA s'en servent pour reconnaître votre organisation."
+    },
+    "general.sameAsInvalid": {
+      "source": "37c91053",
+      "text": "Saisissez des adresses web complètes commençant par https:// ou http://, une par ligne."
+    },
+    "general.sameAsTooMany": {
+      "source": "2677de82",
+      "text": "Indiquez au maximum 20 adresses de profil."
+    },
     "general.search": {
       "source": "69881082",
       "text": "Recherche du site"
@@ -5553,6 +5709,14 @@
     "general.siteTitle": {
       "source": "eed3b091",
       "text": "Nom du site"
+    },
+    "general.skipLink": {
+      "source": "4b546b5e",
+      "text": "Lien d'évitement"
+    },
+    "general.skipLinkHint": {
+      "source": "d537c51f",
+      "text": "Le lien masqué que les visiteurs qui utilisent un clavier ou un lecteur d'écran trouvent en premier sur chaque page. Il passe le menu pour aller au contenu de la page."
     },
     "general.socialImage": {
       "source": "b078574f",
@@ -5667,8 +5831,8 @@
       "text": "{address} ne ressemble pas à un site WordPress, ou son API est désactivée. Importez plutôt un fichier d'export."
     },
     "import.error.other": {
-      "source": "f1873aa7",
-      "text": "Le site WordPress n'a pas pu être importé."
+      "source": "2b214178",
+      "text": "Le site WordPress n'a pas pu être importé. Réessayez. Si cela se reproduit, les détails ci-dessous peuvent aider un développeur."
     },
     "import.error.unreachable": {
       "source": "d3b5b503",
@@ -5883,7 +6047,7 @@
       "text": "Quelqu'un a publié des modifications ici depuis. Si vous remettez les vôtres, les publier remplacera les siennes."
     },
     "kept.throwAway": {
-      "source": "f48a4cdf",
+      "source": "a211c921",
       "text": "Les abandonner"
     },
     "languages.add": {
@@ -6058,6 +6222,34 @@
       "source": "17d0008c",
       "text": "Une partie de ceci sort de ce que vous pouvez modifier"
     },
+    "live.editor": {
+      "source": "3d3d32ff",
+      "text": "Quelqu'un d'autre a publié des modifications ici depuis que vous avez ouvert ce contenu. Chargez sa version pour les voir. Vos modifications sont conservées, donc vous pourrez les remettre ensuite."
+    },
+    "live.editorDraft": {
+      "source": "9451b3de",
+      "text": "Quelqu'un d'autre a ajouté des modifications ici dans le brouillon depuis que vous avez ouvert ce contenu. Chargez sa version pour les voir. Vos modifications sont conservées, donc vous pourrez les remettre ensuite."
+    },
+    "live.keepEditing": {
+      "source": "d233d38c",
+      "text": "Continuer à modifier"
+    },
+    "live.load": {
+      "source": "aea36fb9",
+      "text": "Afficher ses modifications"
+    },
+    "live.loadTheirs": {
+      "source": "225c1b91",
+      "text": "Charger sa version"
+    },
+    "live.newer": {
+      "source": "57c36e6f",
+      "text": "Quelqu'un d'autre a publié des modifications depuis que vous avez ouvert le site."
+    },
+    "live.newerDraft": {
+      "source": "5a9dd95a",
+      "text": "Quelqu'un d'autre a ajouté des modifications à ce brouillon depuis que vous l'avez ouvert."
+    },
     "loadError.contentProblems": {
       "source": "875df66c",
       "text": "Certains fichiers du site ont des problèmes, donc ils ne peuvent pas être modifiés tant qu'ils ne sont pas corrigés."
@@ -6095,8 +6287,8 @@
       "text": "Télécharger les fichiers Markdown"
     },
     "markdownExport.error": {
-      "source": "401c7a94",
-      "text": "Les fichiers Markdown n'ont pas pu être créés."
+      "source": "99bb7d97",
+      "text": "Les fichiers Markdown n'ont pas pu être créés. Réessayez. Si cela se reproduit, les détails ci-dessous peuvent aider un développeur."
     },
     "markdownExport.intro": {
       "source": "f73d0d70",
@@ -6199,8 +6391,8 @@
       "text": "Ce dossier ne contient aucun fichier Markdown. Choisissez le dossier où se trouvent les fichiers .md."
     },
     "markdownImport.error.other": {
-      "source": "d90395b6",
-      "text": "Les fichiers n'ont pas pu être importés."
+      "source": "7f8cc451",
+      "text": "Les fichiers n'ont pas pu être importés. Réessayez. Si cela se reproduit, les détails ci-dessous peuvent aider un développeur."
     },
     "markdownImport.folder": {
       "source": "0325cb2c",
@@ -6371,8 +6563,8 @@
       "text": "Retirer"
     },
     "media.cloudflareVideo": {
-      "source": "6de5075f",
-      "text": "Ce site est publié avec Cloudflare Pages, dont les conditions limitent la diffusion de vidéos et d'autres gros fichiers sur ses offres gratuites sans l'un de ses services payants. Par prudence, mettez les vidéos sur YouTube ou Vimeo et affichez-les avec le bloc Vidéo, qui les lit depuis là-bas."
+      "source": "cb33debf",
+      "text": "Ce site est publié avec Cloudflare, dont les conditions limitent la diffusion de vidéos et d'autres gros fichiers sur ses offres gratuites sans l'un de ses services payants. Par prudence, mettez les vidéos sur YouTube ou Vimeo et affichez-les avec le bloc Vidéo, qui les lit depuis là-bas."
     },
     "media.cloudflareVideoTerms": {
       "source": "3a95d1ab",
@@ -6382,9 +6574,17 @@
       "source": "8dc21305",
       "text": "Copiée"
     },
+    "media.copiedAnnounced": {
+      "source": "1a8d9715",
+      "text": "L'adresse de {name} a été copiée."
+    },
     "media.copy": {
       "source": "5fa0a1bc",
       "text": "Copier l'adresse"
+    },
+    "media.copyFile": {
+      "source": "a3bb6cc1",
+      "text": "Copier l'adresse de {name}"
     },
     "media.credit": {
       "source": "9fd1b209",
@@ -6462,6 +6662,14 @@
       "source": "856dbfa3",
       "text": "{name} sera retiré du site."
     },
+    "media.deleteBodyWithHistory": {
+      "source": "73f399ca",
+      "text": "{name} sera retiré du site. Si vous en avez de nouveau besoin, Paramètres du site → Historique du site permet de restaurer le site tel qu'il était avant."
+    },
+    "media.deleteFile": {
+      "source": "2617e173",
+      "text": "Supprimer {name}"
+    },
     "media.deleteManyBody": {
       "source": "dd555897",
       "text": "Ces {count} fichiers seront retirés du site."
@@ -6514,6 +6722,10 @@
       "source": "0ec24245",
       "text": "Détails"
     },
+    "media.detailsFile": {
+      "source": "4ebdfa73",
+      "text": "Détails de {name}"
+    },
     "media.detailsMessage": {
       "source": "90a41fee",
       "text": "Modifier les détails de {name}"
@@ -6527,8 +6739,8 @@
       "text": "Déposez des fichiers ici pour les téléverser"
     },
     "media.empty": {
-      "source": "7e147942",
-      "text": "Il n'y a pas encore d'images ni de fichiers."
+      "source": "2c981b40",
+      "text": "Il n'y a pas encore d'images ni de fichiers. Choisissez Téléverser des fichiers, ou déposez des fichiers ici."
     },
     "media.error.font": {
       "source": "02d9e9d5",
@@ -6654,6 +6866,10 @@
       "source": "e4d54f63",
       "text": "Remplacer"
     },
+    "media.replaceFile": {
+      "source": "e6398568",
+      "text": "Remplacer {name}"
+    },
     "media.replaceKind": {
       "source": "e7222450",
       "text": "{name} est d'un autre type que {target}. Remplacez-le par un fichier du même type, ou téléversez {name} comme nouveau fichier."
@@ -6675,8 +6891,8 @@
       "text": "Trouver un fichier"
     },
     "media.select": {
-      "source": "04dce18e",
-      "text": "Sélectionner des fichiers"
+      "source": "3e892b4d",
+      "text": "Sélectionner"
     },
     "media.selectDone": {
       "source": "8dd31791",
@@ -6767,7 +6983,7 @@
       "text": "Étiqueter {count} fichiers"
     },
     "media.tagRemove": {
-      "source": "6bec23e5",
+      "source": "41200293",
       "text": "Retirer {tag}"
     },
     "media.tagSelected": {
@@ -6807,8 +7023,8 @@
       "text": "{name} : {places}"
     },
     "menus.add": {
-      "source": "dbaec1f3",
-      "text": "Ajouter un menu"
+      "source": "acfbd8b4",
+      "text": "Nouveau menu"
     },
     "menus.addLink": {
       "source": "e533846c",
@@ -6823,8 +7039,8 @@
       "text": "Supprimer le menu"
     },
     "menus.empty": {
-      "source": "89c79eaa",
-      "text": "Il n'y a pas encore de menus."
+      "source": "e2884d5c",
+      "text": "Il n'y a pas encore de menus. Choisissez Nouveau menu pour en créer un pour l'en-tête ou le pied de page."
     },
     "menus.href": {
       "source": "e72542a6",
@@ -7154,6 +7370,10 @@
       "source": "c3fd1573",
       "text": "Partage"
     },
+    "pages.actions": {
+      "source": "e65fb504",
+      "text": "Actions"
+    },
     "pages.column.address": {
       "source": "700560f3",
       "text": "Adresse"
@@ -7175,12 +7395,16 @@
       "text": "Modifier"
     },
     "pages.empty": {
-      "source": "b277e2f1",
-      "text": "Ce site n'a pas encore de pages."
+      "source": "f23f3340",
+      "text": "Ce site n'a pas encore de pages. Choisissez Nouvelle page pour ajouter la première."
     },
     "pages.homeCantDelete": {
       "source": "52d705f9",
       "text": "La page d'accueil ne peut pas être supprimée."
+    },
+    "pages.homeFixed": {
+      "source": "c5095218",
+      "text": "La page d'accueil reste toujours à /, donc elle ne peut pas être déplacée, programmée ni supprimée."
     },
     "pages.look": {
       "source": "69960bb6",
@@ -7389,6 +7613,10 @@
     "plugins.code": {
       "source": "10d962b3",
       "text": "Ce que fait son code"
+    },
+    "plugins.code.failed": {
+      "source": "4538b564",
+      "text": "Son code n'a pas pu être lu, donc rien n'indique ce qu'il pourrait faire, et elle ne peut pas être installée d'ici. Réessayez plus tard."
     },
     "plugins.code.intro": {
       "source": "667d40af",
@@ -7695,8 +7923,8 @@
       "text": "Seuls les propriétaires du site sur GitHub peuvent ouvrir le formulaire."
     },
     "plugins.secrets.gitlab.add": {
-      "source": "268c6688",
-      "text": "Pour {name} : choisissez Add variable, choisissez Masked sous Visibility, laissez Protect variable coché, tapez goodfellow-tasks sous Environments si GitLab le propose, pour que seule la tâche la reçoive, tapez {name} dans Key, collez sa valeur dans Value, et choisissez Add variable."
+      "source": "d2900aa1",
+      "text": "Pour {name} : choisissez Add variable, choisissez Masked sous Visibility, laissez Protect variable coché, tapez goodfellow-tasks sous Environments si GitLab le propose, pour que les autres tâches du site ne la reçoivent pas, tapez {name} dans Key, collez sa valeur dans Value, et choisissez Add variable."
     },
     "plugins.secrets.gitlab.link": {
       "source": "bed2f566",
@@ -7838,6 +8066,18 @@
       "source": "bf559bb6",
       "text": "La construction de votre site n'écrit pas encore la liste des versions de ses paquets, dont les extensions installées ici ont besoin. Un développeur doit d'abord mettre à jour sa configuration de construction à partir de celle du modèle."
     },
+    "preview.darkMode": {
+      "source": "317057e9",
+      "text": "Aperçu en mode sombre"
+    },
+    "preview.frameTitle": {
+      "source": "951b10a2",
+      "text": "Aperçu du site"
+    },
+    "preview.frameTitlePage": {
+      "source": "26a69fbd",
+      "text": "Aperçu de {path}"
+    },
     "publish.button": {
       "source": "6c6229a8",
       "text": "Publier"
@@ -7851,12 +8091,24 @@
       "text": "Publié."
     },
     "publish.error": {
-      "source": "56c30719",
-      "text": "Vos modifications n'ont pas pu être publiées. Vérifiez votre connexion et réessayez."
+      "source": "3b1b1e23",
+      "text": "Vos modifications n'ont pas pu être publiées. Elles sont toujours là, donc réessayez. Si cela se reproduit, les détails ci-dessous peuvent aider un développeur."
+    },
+    "publish.forbidden": {
+      "source": "2ef5e80f",
+      "text": "Votre compte ne peut plus publier sur ce site. Demandez à l'un des propriétaires du site de vous redonner accès."
     },
     "publish.invalid": {
       "source": "3a8018f8",
       "text": "Corrigez les problèmes signalés avant de publier."
+    },
+    "publish.offline": {
+      "source": "56c30719",
+      "text": "Vos modifications n'ont pas pu être publiées. Vérifiez votre connexion et réessayez."
+    },
+    "publish.partlyPublished": {
+      "source": "ae112315",
+      "text": "Vos modifications ont été enregistrées par-dessus une modification plus récente de quelqu'un d'autre et n'ont pas pu être annulées. Rechargez la page, puis consultez l'historique du site avant de publier à nouveau."
     },
     "publish.publishing": {
       "source": "8ccde1f2",
@@ -7865,6 +8117,14 @@
     "publish.putMineBack": {
       "source": "1debbe20",
       "text": "Remettre mes modifications"
+    },
+    "publish.rateLimited": {
+      "source": "4fc024f9",
+      "text": "{host} reçoit trop de demandes de ce compte. Attendez une minute, puis publiez à nouveau."
+    },
+    "publish.rateLimitedNoHost": {
+      "source": "feae42cb",
+      "text": "L'hébergeur du site reçoit trop de demandes de ce compte. Attendez une minute, puis publiez à nouveau."
     },
     "publish.reloaded": {
       "source": "34cb943d",
@@ -7875,12 +8135,12 @@
       "text": "Publier la page « {title} »"
     },
     "redirects.add": {
-      "source": "7dfc4484",
-      "text": "Ajouter une redirection"
+      "source": "70f68913",
+      "text": "Nouvelle redirection"
     },
     "redirects.empty": {
-      "source": "4f220445",
-      "text": "Il n'y a pas encore de redirections."
+      "source": "ff6decbd",
+      "text": "Il n'y a pas encore de redirections. Choisissez Nouvelle redirection quand une page est déplacée, pour que les anciens liens fonctionnent toujours."
     },
     "redirects.from": {
       "source": "7f1360ca",
@@ -8079,8 +8339,8 @@
       "text": "{host} a d'abord besoin que l'application du service de connexion y soit installée."
     },
     "security.add.error.other": {
-      "source": "48e86a7c",
-      "text": "La page de connexion n'a pas pu être créée."
+      "source": "e850edcf",
+      "text": "La page de connexion n'a pas pu être créée. Réessayez. Si cela se reproduit, les détails ci-dessous peuvent aider un développeur."
     },
     "security.add.error.owner": {
       "source": "8e4274f7",
@@ -8321,6 +8581,18 @@
     "settings.sidebar.expand": {
       "source": "d9fcb0d4",
       "text": "Afficher les noms"
+    },
+    "settings.sidebar.plugins": {
+      "source": "847d7bcb",
+      "text": "Extensions"
+    },
+    "settings.sidebar.site": {
+      "source": "ba38a36e",
+      "text": "Site"
+    },
+    "settings.sidebar.tools": {
+      "source": "e9619164",
+      "text": "Outils et accès"
     },
     "settings.tab.adminLanguages": {
       "source": "7261904d",
@@ -8982,6 +9254,10 @@
       "source": "7f36ba53",
       "text": "Le fichier n'a pas pu être lu."
     },
+    "siteTransfer.error.tooLarge": {
+      "source": "eeaacecc",
+      "text": "Ce fichier contient plus de fichiers, ou des fichiers plus volumineux, qu'un export de site ne pourrait en avoir, donc il n'est pas lu."
+    },
     "siteTransfer.export.button": {
       "source": "a3a4c204",
       "text": "Télécharger pour un autre site Goodfellow"
@@ -9130,9 +9406,13 @@
       "source": "95491201",
       "text": "les réglages de mise à jour"
     },
+    "siteTransfer.note.adminText": {
+      "source": "f6f4c914",
+      "text": "Les mots du panneau d'administration en {codes} sont apportés. Les éditeurs les lisent quand ils se connectent et publient, vérifiez-les donc d'abord."
+    },
     "siteTransfer.note.code": {
-      "source": "7342b260",
-      "text": "Le code personnalisé est apporté. Il s'exécute sur chaque page, vérifiez-le donc d'abord."
+      "source": "7c628563",
+      "text": "Du code personnalisé, ou un service que les pages chargent ou auquel elles envoient les réponses des visiteurs, est apporté. Il touche chaque page, vérifiez-le donc d'abord."
     },
     "siteTransfer.note.collectionDiffers": {
       "source": "abb35b3e",
@@ -9153,6 +9433,10 @@
     "siteTransfer.note.missingBlock": {
       "source": "ce296168",
       "text": "{name} ne fait pas partie des blocs de ce site. Il est utilisé dans {items}."
+    },
+    "siteTransfer.note.otherSpelling": {
+      "source": "8634c7a9",
+      "text": "Laissés de côté, car leurs noms écrivent autrement l'un des dossiers ou fichiers de contenu de Goodfellow, par exemple avec d'autres majuscules, ce que certains ordinateurs lisent comme le même nom : {items}."
     },
     "siteTransfer.note.ownersBlocks": {
       "source": "3f373b2a",
@@ -9583,16 +9867,16 @@
       "text": "Modifier le bloc synchronisé"
     },
     "synced.editorUnused": {
-      "source": "9b1bf89d",
-      "text": "Rien n'affiche encore ce bloc synchronisé. Placez-le sur une page avec le bloc Bloc synchronisé."
+      "source": "35443cc5",
+      "text": "Rien n'affiche encore ce bloc synchronisé. Pour l'utiliser, ajoutez un bloc Bloc synchronisé à une page et choisissez-y celui-ci."
     },
     "synced.editorUsed": {
       "source": "0ec9ff4e",
       "text": "Les modifications apparaissent sur {places} quand vous publiez."
     },
     "synced.empty": {
-      "source": "ef9e1bd6",
-      "text": "Il n'y a pas encore de blocs synchronisés."
+      "source": "de80ef86",
+      "text": "Il n'y a pas encore de blocs synchronisés. Créez-en un pour afficher le même contenu, comme des horaires d'ouverture, sur de nombreuses pages et le modifier à un seul endroit."
     },
     "synced.intro": {
       "source": "c8d710d7",
@@ -9663,8 +9947,8 @@
       "text": "Enregistrer comme bloc synchronisé"
     },
     "synced.saveAction": {
-      "source": "4d2d5d68",
-      "text": "Enregistrer"
+      "source": "87d9d743",
+      "text": "Enregistrer comme bloc synchronisé"
     },
     "synced.saveHint": {
       "source": "a4b3f71f",
@@ -9789,6 +10073,18 @@
     "theme.codeLight": {
       "source": "a5cb1e19",
       "text": "Couleurs claires"
+    },
+    "theme.codePreview": {
+      "source": "e2910b20",
+      "text": "Aperçu des couleurs du code"
+    },
+    "theme.codePreviewComment": {
+      "source": "535a792a",
+      "text": "Exemple de code"
+    },
+    "theme.codePreviewTitle": {
+      "source": "8cff8a72",
+      "text": "Mon site"
     },
     "theme.color.accent": {
       "source": "eaf105c7",
@@ -10210,13 +10506,29 @@
       "source": "1093b714",
       "text": "Pas à jour"
     },
+    "unsaved.body": {
+      "source": "71bf4cd6",
+      "text": "Vos modifications sur cette page seront perdues."
+    },
     "unsaved.confirm": {
-      "source": "872fa34a",
-      "text": "Vous avez des modifications qui ne sont pas encore publiées. Partir quand même et les perdre ?"
+      "source": "433a4fd7",
+      "text": "Partir sans publier ? Vos modifications sur cette page seront perdues. Choisissez OK pour partir, ou Annuler pour rester."
     },
     "unsaved.label": {
       "source": "92fe1ed9",
       "text": "Modifications non publiées"
+    },
+    "unsaved.leave": {
+      "source": "567ad46f",
+      "text": "Partir et perdre les modifications"
+    },
+    "unsaved.stay": {
+      "source": "0152beda",
+      "text": "Rester sur cette page"
+    },
+    "unsaved.title": {
+      "source": "7efec13a",
+      "text": "Partir sans publier ?"
     },
     "updates.automatic.hint": {
       "source": "47afb6e1",
@@ -10281,6 +10593,10 @@
     "updates.enable": {
       "source": "0966c4ba",
       "text": "Activer les mises à jour automatiques"
+    },
+    "updates.error.exposed": {
+      "source": "abf65062",
+      "text": "Les mises à jour n'ont pas été activées, car des personnes qui ne peuvent pas publier sur le site en ligne pourraient le faire par une autre partie protégée du projet sur GitLab. L'un des propriétaires du site peut ouvrir les paramètres du projet sur GitLab et ne laisser que les Maintainers modifier celles nommées dans les détails, ou cesser de les protéger, puis réactiver les mises à jour."
     },
     "updates.error.load": {
       "source": "a9acac43",
@@ -10362,6 +10678,10 @@
       "source": "fc7d3f57",
       "text": "Le {date}, la mise à jour n'a pas fonctionné, donc rien n'a changé et le site est resté tel qu'il était."
     },
+    "updates.last.nextjs": {
+      "source": "22762e32",
+      "text": "Le {date}, Next.js {version} a été installé, la version qu'utilisent les sites Next.js de Goodfellow."
+    },
     "updates.last.none": {
       "source": "6d450772",
       "text": "Aucune mise à jour n'a encore été lancée."
@@ -10433,6 +10753,18 @@
     "updates.newer.whatsNew": {
       "source": "091ebd33",
       "text": "Nouveautés"
+    },
+    "updates.nextjs.later": {
+      "source": "b23079ec",
+      "text": "Next.js reste à {from} pour le moment. La mise à jour d'une prochaine nuit le fera passer à {to}."
+    },
+    "updates.nextjs.moved": {
+      "source": "76484510",
+      "text": "Next.js est passé de {from} à {to}, la version qu'utilisent les sites Next.js de Goodfellow."
+    },
+    "updates.nextjs.waits": {
+      "source": "dc96a444",
+      "text": "Ce site reste sur Next.js {from} pour le moment : ses fichiers de configuration datent d'avant que les mises à jour ne changent la version de Next.js, donc ils refuseraient {to}. Une fois qu'un développeur les aura mis à jour, les mises à jour la changeront d'elles-mêmes."
     },
     "updates.nightly.always": {
       "source": "869b8e32",
